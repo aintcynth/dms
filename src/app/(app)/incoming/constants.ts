@@ -1,0 +1,4 @@
+export const TYPES = ['Memorandum Circular', 'Memorandum', 'Circular', 'TESDA Order', 'Office Order',' Bulletin', 'Cluster Order', 'Letter', 'Billing Statement', 'Advisory', 'Press Release','Application Documents', 'After Activity Report', 'Others']
+export const LOCS = ['Regional Office', 'TESDA Training Institutions (TTI)', 'Technical-Vocational Institutions(TVI)', 'Others']
+export const MODE =['Personal', 'E-mail', 'Courrier']
+export const PERSONNEL =['Jonathan B. Cabrera', 'Sarah Jane P. Lorenzo', 'Mario G. Hertrudes', 'Gerlie G. Tagacay', 'Emily L. Cuntapay', 'Harlene M. Pahulayan', 'Mariel A. Sambrano', 'John Reighnell R. Buenaventura', 'Annette B. Acorda', 'Rayza B. Magora', 'Jezh Christian T. Rivera', 'Hiacynth G. Bacani', 'Giovanni G. Ventura', 'Ritchie A. Pastoral', 'Rosana B. Reyes', 'Analiza E. Jayona', 'Genaro Ronald C. Ibay (Provincial Director)']
